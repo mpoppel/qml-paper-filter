@@ -1,7 +1,7 @@
 # arXiv Daily Digest - 2026-12-16
 
 **Search Period:** Last 7 days  
-**Papers Found:** 9
+**Papers Found:** 7
 
 ## Summary
 
@@ -17,18 +17,6 @@ This digest covers:
 
 ## Papers
 
-
-### [Variational Quantum Programs with Open Clocks](http://arxiv.org/abs/2610.40988v2)
-**Authors:** Javaria Ghafoor, Amr Sabry  
-**Published:** 2026-10-29  
-**Updated:** 2026-12-09  
-**Categories:** quant-ph  
-
-**Abstract:** Variational quantum algorithms leave the durations of Hamiltonian evolutions open for a classical optimizer to set. The Hamilton quantum programming language writes programs as such evolutions, but fixes every duration as an exact dyadic time. We present VHamilton, a minimal extension of Hamilton in which durations can be left as open clocks: one program denotes a family of Hamiltonian trajectorie...
-
-[View on arXiv](http://arxiv.org/abs/2610.40988v2) | [PDF](https://arxiv.org/pdf/2610.40988v2)
-
----
 
 ### [Spectral gaps and slow modes of Pauli rotations and random quantum circuits](http://arxiv.org/abs/2609.40164v3)
 **Authors:** Ziyuan Dong, Xiang Fan  
@@ -63,18 +51,6 @@ This digest covers:
 **Abstract:** Superconducting scanning-tunneling junctions bring phase-sensitive quantum measurements to the atomic scale, but how much information they contain about the superconducting phase, and how that information can be measured, remains unclear. Here we establish a theory of phase quantum Fisher information (QFI) for flux-biased superconducting junctions. We show that the physical phase variation acts th...
 
 [View on arXiv](http://arxiv.org/abs/2612.18622v1) | [PDF](https://arxiv.org/pdf/2612.18622v1)
-
----
-
-### [The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks](http://arxiv.org/abs/2612.14542v1)
-**Authors:** Mejbah Ahammad, Tashin Islam, Md. Saef Ullah Miah et al.  
-**Published:** 2026-12-09  
-**Updated:** 2026-12-09  
-**Categories:** cs.ET, cs.LG, quant-ph  
-
-**Abstract:** Running a neural network coherently, for example as the oracle of Grover search or amplitude estimation, requires every activation to be a reversible Clifford+T circuit. We give a precision-adaptive compiler that returns the cheapest such circuit for a target error, built around two dyadic piecewise-linear families (adder-free DPWL-0 and slope-multiplexed DPWL-SM), and a symbolic simulator that pr...
-
-[View on arXiv](http://arxiv.org/abs/2612.14542v1) | [PDF](https://arxiv.org/pdf/2612.14542v1)
 
 ---
 
